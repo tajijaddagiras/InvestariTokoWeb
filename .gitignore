@@ -1,0 +1,18 @@
+# Composer
+vendor/
+composer.lock
+
+# Database dump (biasanya tidak didorong ke repo)
+# inventaris.sql
+
+# File konfigurasi lokal
+config/local.php
+
+# PHP temporary files
+*.tmp
+*.log
+
+# Windows thumbnail cache
+Thumbs.db
+ehthumbs.db
+Desktop.ini
